@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact | Sok Tehu</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="blog, personal, photography, thoughts, Sok Tehu, jekyll">
+    <meta name="author" content="Karina Tehusijarana">
+    
+    
+    
+    
+    
+    
+    <meta name="description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    
+    <!-- Google Fonts Inconsolata for theme aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    
+    <!-- Facebook Open Graph -->
+    <meta property="og:description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    <meta property="og:title" content="Contact">
+    <meta property="og:url" content="http://localhost:4000/contact.html">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact">
+    <meta name="twitter:description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    <meta name="twitter:url" content="http://localhost:4000/contact.html">
+
+    <!-- Early Theme Detection Script to avoid flash of light-mode -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="navbar container">
+            <a id="author-name" class="alignable pull-left" href="/">Sok Tehu</a>
+            <ul id="navlist" class="alignable pull-right navbar-ul">
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/">About</a>
+                        /
+                    </li>
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/gallery/">Gallery</a>
+                        /
+                    </li>
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/contact/">Contact</a>
+                        /
+                    </li>
+                
+                <li class="alignable pull-left nav-list">
+                    <a href="#" id="theme-toggle" class="theme-toggle-link"></a>
+                </li>
+            </ul>
+        </div>
+        
+        <div style="clear:both"></div>
+        <hr>
+        
+        <div class="container content">
+            <h1 id="contact">Contact</h1>
+
+<p>If you want to chat, share feedback on an essay, or collaborate on a project, feel free to reach out.</p>
+
+<ul>
+  <li>Email: <a href="mailto:karina@tehusijarana.com">karina@tehusijarana.com</a></li>
+  <li>GitHub: <a href="https://github.com/karinatehusijarana">github.com/karinatehusijarana</a></li>
+  <li>Twitter: <a href="https://twitter.com/tehusijarana">@tehusijarana</a></li>
+</ul>
+
+<hr />
+
+<blockquote>
+  <p>“To think is to write, and to write is to think in public.”</p>
+</blockquote>
+
+
+            
+                <hr />
+                <p style="text-align: center; margin-bottom: 10px">
+                <a href="https://github.com/karinatehusijarana" style="color: var(--secondary-text-color)"><small>Sok Tehu by Karina Tehusijarana</small></a>
+                </p>
+            
+        </div>
+    </div>
+
+    <!-- Theme Toggle Logic Script -->
+    <script>
+        const themeToggleLink = document.getElementById('theme-toggle');
+        
+        function updateToggleText(theme) {
+            themeToggleLink.textContent = theme === 'dark' ? '[light]' : '[dark]';
+        }
+
+        // Initial state
+        const currentTheme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+        updateToggleText(currentTheme);
+        
+        themeToggleLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                updateToggleText('light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                updateToggleText('dark');
+            }
+        });
+    </script>
+</body>
+</html>
+
+

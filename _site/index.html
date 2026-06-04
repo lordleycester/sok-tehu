@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About Me | Sok Tehu</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="blog, personal, photography, thoughts, Sok Tehu, jekyll">
+    <meta name="author" content="Karina Tehusijarana">
+    
+    
+    
+    
+    
+    
+    <meta name="description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    
+    <!-- Google Fonts Inconsolata for theme aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    
+    <!-- Facebook Open Graph -->
+    <meta property="og:description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    <meta property="og:title" content="About Me">
+    <meta property="og:url" content="http://localhost:4000/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="About Me">
+    <meta name="twitter:description" content="A personal space by Karina Tehusijarana. Random essays, thoughts, and a photo gallery.">
+    <meta name="twitter:url" content="http://localhost:4000/">
+
+    <!-- Early Theme Detection Script to avoid flash of light-mode -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="navbar container">
+            <a id="author-name" class="alignable pull-left" href="/">Sok Tehu</a>
+            <ul id="navlist" class="alignable pull-right navbar-ul">
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/">About</a>
+                        /
+                    </li>
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/gallery/">Gallery</a>
+                        /
+                    </li>
+                
+                    <li class="alignable pull-left nav-list">
+                        <a href="/contact/">Contact</a>
+                        /
+                    </li>
+                
+                <li class="alignable pull-left nav-list">
+                    <a href="#" id="theme-toggle" class="theme-toggle-link"></a>
+                </li>
+            </ul>
+        </div>
+        
+        <div style="clear:both"></div>
+        <hr>
+        
+        <div class="container content">
+            <p><img class="profile-picture" src="/assets/images/profile.png" alt="Karina Tehusijarana" /></p>
+
+<h1 id="hello-im-karina">Hello! I’m Karina.</h1>
+
+<p>Welcome to <strong>Sok Tehu</strong>, my personal playground of essays, commentary, random thoughts, and photographs.</p>
+
+<p>The name is a playful play on the Indonesian phrase <em>“sok tahu”</em> (meaning “know-it-all” or “pretending to know”) and my last name, <strong>Tehusijarana</strong>. It’s a fitting space for someone who likes to write essays and think about things a bit too much.</p>
+
+<p>I used to host my essays on Medium, but I wanted a space that felt truly mine—where I could control the structure, details, and photography without algorithmic recommendations or paywalls in the way.</p>
+
+<hr />
+
+<section class="essay-section">
+    <h2>Recent Essays</h2>
+    
+    
+        <ul class="essay-list">
+            
+                <li class="essay-item">
+                    <div class="essay-meta">
+                        <span class="essay-date">June 04, 2026</span>
+                        <span class="essay-meta-separator">•</span>
+                        <span class="essay-read-time">
+                            
+                            
+                                1 min read
+                            
+                        </span>
+                    </div>
+                    <h3 class="essay-title">
+                        <a href="/2026/06/04/welcome-to-sok-tehu.html">Welcome to Sok Tehu: Thinking in Public</a>
+                    </h3>
+                    <p class="essay-excerpt">
+                        
+                            Why I started this blog, the meaning of 'Sok Tehu', and the transition from Medium to a self-hosted space on GitHub Pages.
+                        
+                    </p>
+                </li>
+            
+        </ul>
+    
+</section>
+
+
+            
+                <hr />
+                <p style="text-align: center; margin-bottom: 10px">
+                <a href="https://github.com/karinatehusijarana" style="color: var(--secondary-text-color)"><small>Sok Tehu by Karina Tehusijarana</small></a>
+                </p>
+            
+        </div>
+    </div>
+
+    <!-- Theme Toggle Logic Script -->
+    <script>
+        const themeToggleLink = document.getElementById('theme-toggle');
+        
+        function updateToggleText(theme) {
+            themeToggleLink.textContent = theme === 'dark' ? '[light]' : '[dark]';
+        }
+
+        // Initial state
+        const currentTheme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+        updateToggleText(currentTheme);
+        
+        themeToggleLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                updateToggleText('light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                updateToggleText('dark');
+            }
+        });
+    </script>
+</body>
+</html>
+
+
